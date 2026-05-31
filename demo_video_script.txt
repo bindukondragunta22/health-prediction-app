@@ -1,0 +1,23 @@
+Demo Video Script - Health Prediction Application
+
+Hello, my name is Bindhu Kondragunta. This is my Task 1 submission for the Junior AI/ML Developer role.
+
+I developed a Health Prediction Application using Python, Streamlit, SQLite, and basic AI/ML health-risk prediction logic.
+
+I selected Streamlit because it allows fast development of simple and user-friendly Python web applications. I used SQLite because it provides lightweight persistent storage without requiring complex setup.
+
+Now I will demonstrate the application.
+
+First, this is the Add Patient page. Here, the user can enter full name, date of birth, email address, glucose, haemoglobin, and cholesterol values. After submitting the form, the application validates the inputs and generates health prediction remarks.
+
+For example, if the glucose value is high, the remarks show diabetes risk. If haemoglobin is low, it shows possible anaemia risk. If cholesterol is high, it shows cholesterol risk.
+
+Next, I will open the View Records page. This page displays all stored patient records from the SQLite database. The user can also download the records as a CSV file.
+
+Now, I will demonstrate the Update Record feature. I can select a patient record by ID, modify the values, and save the updated record. The application regenerates the prediction remarks based on updated blood test values.
+
+Finally, I will demonstrate the Delete Record feature. I can select a record and delete it from the database.
+
+The main challenges I handled were input validation, maintaining persistent database records, and designing simple prediction logic that can later be replaced with an external AI/ML or health API.
+
+Thank you for reviewing my submission.

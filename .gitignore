@@ -1,0 +1,4 @@
+patients.db
+__pycache__/
+*.pyc
+.env
